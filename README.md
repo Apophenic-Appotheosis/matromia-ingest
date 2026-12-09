@@ -18,7 +18,7 @@ Use newer GM rulings and session recaps first, followed by player-authored chara
 
 The narration source is in [`audio_script`](audio_script), with voice direction in [`Matromia_Audio_Instructions.txt`](Matromia_Audio_Instructions.txt). `render_matromia_audio.ps1` renders six MP3 chapters after `OPENAI_API_KEY` is configured locally. Generated audio belongs under `output/speech` and temporary jobs under `tmp/speech`.
 
-## Autumn Solstice lookup app
+## Autumn Equinox lookup app
 
 Autumn is a local Matromia Q&A and archive-management prototype designed so its core can later sit behind a Discord adapter. It provides:
 

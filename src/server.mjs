@@ -129,7 +129,7 @@ async function main() {
 
       if (request.method === 'GET' && url.pathname === '/api/status') {
         return json(response, 200, {
-          name: 'Autumn Solstice', model, maxOutputTokens,
+          name: 'Autumn Equinox', model, maxOutputTokens,
           openAiConfigured: Boolean(process.env.OPENAI_API_KEY),
           authorConfigured: verified(process.env.AUTUMN_AUTHOR_KEY, process.env.AUTUMN_AUTHOR_KEY),
           inventory: { generatedAt: inventory.generatedAt, fileCount: inventory.fileCount, entryCount: inventory.entryCount }
@@ -252,7 +252,7 @@ async function main() {
   });
 
   server.listen(port, host, () => {
-    console.log(`Autumn Solstice is listening at http://${host}:${port}`);
+    console.log(`Autumn Equinox is listening at http://${host}:${port}`);
     console.log(`Indexed ${inventory.entryCount} passages from ${inventory.fileCount} files using ${model}.`);
     if (!process.env.OPENAI_API_KEY) console.log('OPENAI_API_KEY is not set; local search fallback is active.');
     if (!process.env.AUTUMN_AUTHOR_KEY || process.env.AUTUMN_AUTHOR_KEY === 'replace-with-a-long-random-secret') {
