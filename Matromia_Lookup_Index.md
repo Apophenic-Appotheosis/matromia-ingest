@@ -27,6 +27,8 @@ This index answers two questions: **where should I look?** and **how authoritati
 | Frostlands rules | `rule stuff2/rulesmain .txt` |
 | Frostlands character builds | Root character files: `chad`, `ecrida`, `oshi`, `skipper`, `thaumiel`, `the forever dm` |
 | Demon/Abyss roleplay | `minirps.txt`, `Ulziri_the_Hollow_Tongue.txt` |
+| Blank character sheet | `Character template.txt` |
+| Condensed summaries (derived, not primary) | `Matromia_Overview.md`, `Matromia_Game_Cram_Guide.md`, `Matromia_Player_Character_Profiles.md`, `Matromia_Settings_Gazetteer.md` |
 
 ## File-by-file index
 
@@ -293,9 +295,7 @@ This index answers two questions: **where should I look?** and **how authoritati
 - **Contains:** Casper's combat prescience, staff with concealed blades, tails, acrobatics, hidden weapons, street-fighting instincts, and Varik's effort to build Casper's confidence.
 - **Use for:** combat characterization and their relationship.
 
-#### `history/Mae Bases.txt`, `history/sonat section.txt`, `history/shrine.txt`, `history/northern dojo.txt`
-
-- These are best treated as **character canon and relationship evidence**, not general chronology. Cross-check their dates against the session recap.
+> **Note:** the character-side roleplay files above (`Mae Bases`, `sonat section`, `shrine`, `northern dojo`, and the others) are best treated as **character canon and relationship evidence**, not general chronology. Cross-check their dates against the session recap.
 
 ### Separate Frostlands recap
 
